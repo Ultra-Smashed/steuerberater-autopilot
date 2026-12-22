@@ -1,6 +1,6 @@
 ---
 name: steuerberater-autopilot
-description: "Sammelt Belege für deinen Steuerberater, ohne Lexware oder sevDesk: holt Rechnungen aus Postfach, Ordnern und Portalen wie Amazon, Meta oder Adobe, sortiert sie nach Monat, gleicht sie mit dem CSV-Export der Bank ab, meldet jede Zahlung ohne Beleg, schlägt Buchungen nach SKR03 oder SKR04 vor und erzeugt nach Freigabe ein Paket mit DATEV-Datei für die Kanzlei. Teilt Auszahlungen von Stripe, PayPal und Shopify in Umsatz und Gebühren auf, überwacht offene Rechnungen und entwirft Mahnungen. Benutze diesen Skill immer, wenn jemand Steuerberater-Autopilot, Belege für den Steuerberater, Belege sammeln, fehlende Belege, Kontoauszug abgleichen, Buchungsvorschläge, DATEV-Datei, Buchungsstapel, Monatsabschluss für die Kanzlei, Stripe-, PayPal- oder Shopify-Auszahlung aufteilen, offene Rechnungen, Mahnung schreiben oder Vorbuchhaltung ohne Buchhaltungsprogramm erwähnt, und wenn eine geplante Aufgabe „Steuerberater-Autopilot: …“ läuft. Wer Lexware Office oder sevDesk nutzt, nimmt den Buchhaltungs-Autopilot."
+description: "Sammelt Belege für deinen Steuerberater, ohne Lexware oder sevDesk: holt Rechnungen aus Postfach, Ordnern und Portalen wie Amazon, Meta oder Adobe, sortiert sie nach Monat, gleicht sie mit dem CSV-Export der Bank ab, meldet jede Zahlung ohne Beleg, schlägt Buchungen nach SKR03 oder SKR04 vor und erzeugt nach Freigabe ein Paket mit DATEV-Datei für die Kanzlei. Teilt Auszahlungen von Stripe, PayPal und Shopify in Umsatz und Gebühren auf, überwacht offene Rechnungen und entwirft Mahnungen. Benutze diesen Skill immer, wenn jemand Steuerberater-Autopilot, Belege für den Steuerberater, Belege sammeln, fehlende Belege, alle Belege für ein Jahr, Kontoauszug abgleichen, Buchungsvorschläge, DATEV-Datei, Buchungsstapel, Monatsabschluss für die Kanzlei, Stripe-, PayPal- oder Shopify-Auszahlung aufteilen, offene Rechnungen, Mahnung schreiben oder Vorbuchhaltung erwähnt, und wenn eine geplante Aufgabe „Steuerberater-Autopilot: …“ läuft. Wer Lexware Office oder sevDesk nutzt, nimmt den Buchhaltungs-Autopilot."
 ---
 
 # Steuerberater-Autopilot
@@ -13,6 +13,7 @@ Für Selbstständige mit Steuerberater, aber ohne Buchhaltungsprogramm. Alles li
 |---|---|
 | Erstes Mal, „richte ein“, Einstellungen ändern | `routinen/einrichtung.md` |
 | Geplante Nachtschicht, „hol neue Belege“ | `routinen/nacht.md` |
+| „Hol alle Belege für 2026“, mehrere Monate oder ein ganzes Jahr nachholen | `routinen/nachholen.md` |
 | „Was fehlt noch?“, Monat abgleichen, Fehlliste durchgehen | `routinen/abgleich.md` |
 | „Mach den Monat fertig“, Buchungsvorschläge, DATEV-Datei, Paket für die Kanzlei | `routinen/monatsabschluss.md` |
 | „Wer hat noch nicht bezahlt?“, Mahnung | `routinen/mahnungen.md` |

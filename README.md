@@ -4,7 +4,7 @@ Ein Skill für Claude. Er macht die Vorbuchhaltung für deinen Steuerberater, **
 
 Kostenlos, MIT-Lizenz. Du nutzt schon Lexware Office oder sevDesk? Dann nimm den [Buchhaltungs-Autopilot](https://github.com/Ultra-Smashed/buchhaltungs-autopilot).
 
-> **Beta (0.4.0).** Teste zuerst mit einem Monat und gib die Datei deiner Kanzlei mit der Bitte, sie vor der Übernahme zu prüfen. [Was noch nicht geprüft ist](#beta-was-noch-nicht-geprüft-ist)
+> **Beta (0.4.1).** Teste zuerst mit einem Monat und gib die Datei deiner Kanzlei mit der Bitte, sie vor der Übernahme zu prüfen. [Was noch nicht geprüft ist](#beta-was-noch-nicht-geprüft-ist)
 
 Die Morgen-Nachricht sieht so aus (Beispiel):
 
@@ -80,6 +80,8 @@ Die Menünamen können in der deutschen Oberfläche übersetzt sein.
 
 Schreib Claude: **„Richte den Steuerberater-Autopiloten ein.“** Claude fragt nach Firma, Postfächern, Konten und Portalen, legt den Ordner an und macht einen Probelauf.
 
+Ein ganzes Jahr aufarbeiten: **„Hol alle Belege für 2026.“** Den Jahresabschluss selbst macht weiter die Kanzlei.
+
 Frag deine Kanzlei am besten vorher nach Kontenrahmen (SKR03 oder SKR04), Beraternummer, Mandantennummer und Sachkontenlänge, und ob sie die Bank selbst einspielt. Fehlende Nummern ersetzt der Skill durch Platzhalter.
 
 Ausführliche Anleitung: [thanisch.co/wissen/guides/steuerberater-autopilot](https://thanisch.co/wissen/guides/steuerberater-autopilot)
@@ -105,7 +107,7 @@ Claude liest Rechnungs-Mails, Belege, Kontobewegungen und auf Wunsch Kalenderter
 ```
 skills/steuerberater-autopilot/
   SKILL.md      Einstieg und Regeln
-  routinen/     einrichtung, nacht, abgleich, monatsabschluss, mahnungen, lernen
+  routinen/     einrichtung, nacht, nachholen, abgleich, monatsabschluss, mahnungen, lernen
   references/   buchen, zahlungsanbieter, kleinunternehmer, bewirtung, portale, datenschutz
   scripts/      Ablage, Abgleich, Kontierung, DATEV-Datei, Mahnungen
   daten/        Konten, Steuerwerte, Anbieter
