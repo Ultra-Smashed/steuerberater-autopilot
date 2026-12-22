@@ -1,0 +1,27 @@
+{
+  "name": "steuerberater-autopilot",
+  "description": "Vorbuchhaltung für deinen Steuerberater, ohne Buchhaltungsprogramm: sammelt Rechnungen aus Postfach, Ordnern und Portalen, findet jede Zahlung ohne Beleg, schlägt Buchungen nach SKR03 oder SKR04 vor und erzeugt nach deiner Freigabe eine DATEV-Datei für die Kanzlei. Beta.",
+  "version": "0.4.0",
+  "author": {
+    "name": "Christopher Thanisch",
+    "url": "https://thanisch.co"
+  },
+  "repository": "https://github.com/Ultra-Smashed/steuerberater-autopilot",
+  "license": "MIT",
+  "keywords": [
+    "buchhaltung",
+    "steuerberater",
+    "datev",
+    "belege",
+    "skr03",
+    "skr04",
+    "stripe",
+    "paypal",
+    "shopify",
+    "kleinunternehmer",
+    "selbststaendig",
+    "deutsch",
+    "claude-skills"
+  ],
+  "homepage": "https://thanisch.co/wissen/guides/steuerberater-autopilot"
+}

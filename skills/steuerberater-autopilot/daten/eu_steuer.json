@@ -1,0 +1,8 @@
+{
+ "hinweis": "Stand Mai 2026, halbjährlich prüfen. Nur für private Kunden. Sondergebiete (Kanaren, Madeira, Azoren, Büsingen, Nordirland) kennt der Skill nicht.",
+ "quellen": ["europa.eu/youreurope: Mehrwertsteuersätze in den EU-Ländern", "wko.at: Mehrwertsteuersätze in der EU, Stand 1.5.2026", "§ 3a Abs. 5, § 3c Abs. 4 UStG, ab 2027 laut Entwurf in § 3f UStG", "Schlüssel: Taxdoo DATEV-Export (240), Simba Kurzanleitung OSS (240, 280). Von einer Kanzlei noch nicht bestätigt"],
+ "schwelle_netto_cent": 1000000,
+ "bu": {"ware": "240", "digital": "280"},
+ "normalsatz": {"AT": 20, "BE": 21, "BG": 20, "CY": 19, "CZ": 21, "DK": 25, "EE": 24, "ES": 21, "FI": 25.5, "FR": 20, "GR": 24, "HR": 25, "HU": 27, "IE": 23, "IT": 22, "LT": 21, "LU": 17, "LV": 21, "MT": 18, "NL": 21, "PL": 23, "PT": 23, "RO": 21, "SE": 25, "SI": 22, "SK": 23},
+ "ermaessigt": {"AT": [10, 13], "BE": [6, 12], "BG": [9], "CY": [5, 9], "CZ": [12], "EE": [9], "ES": [10], "FI": [10, 13.5], "FR": [5.5, 10, 2.1], "GR": [6, 13], "HR": [5, 13], "HU": [5, 18], "IE": [9, 13.5], "IT": [4, 5, 10], "LV": [5, 12], "NL": [9], "PL": [5, 8], "PT": [6, 13], "RO": [11], "SE": [6, 12], "SI": [5, 9.5], "SK": [5, 19]}
+}

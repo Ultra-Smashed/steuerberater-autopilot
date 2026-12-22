@@ -1,0 +1,37 @@
+{
+ "hinweis": "Jedes Jahr prüfen. Fehlt ein Jahr, rechnet das Script nicht.",
+ "gwg_netto_cent": 80000,
+ "gwg_quelle": "§ 6 Abs. 2 EStG, 800 € netto, Stand Dezember 2026",
+ "bewirtung_abziehbar_prozent": 70,
+ "bewirtung_quelle": "§ 4 Abs. 5 Nr. 2 EStG",
+ "reise": {
+  "2026": {
+   "klein_cent": 1400,
+   "ganz_cent": 2800,
+   "km_cent": 30,
+   "stand": "bestätigt"
+  },
+  "2027": {
+   "klein_cent": 1400,
+   "ganz_cent": 2800,
+   "km_cent": 30,
+   "stand": "Werte von 2026, für 2027 im Dezember 2026 noch nicht amtlich bestätigt"
+  }
+ },
+ "reise_quelle": "§ 9 Abs. 4a EStG, nur Inland. Kürzung je gestellter Mahlzeit: Frühstück 20 %, Mittag- und Abendessen je 40 % der vollen Pauschale",
+ "verzug": {
+  "basiszins_prozent": {
+   "2026-01-01": 1.27,
+   "2026-07-01": 1.52
+  },
+  "aufschlag_firma": 9,
+  "aufschlag_privat": 5,
+  "pauschale_firma_cent": 4000,
+  "quelle": "Deutsche Bundesbank (§ 247 BGB), § 288 BGB. Wird zum 1.1. und 1.7. neu festgesetzt, dann hier ergänzen."
+ },
+ "kleinunternehmer": {
+  "vorjahr_cent": 2500000,
+  "laufend_cent": 10000000,
+  "quelle": "§ 19 Abs. 1 UStG, Stand Dezember 2026. Im Gründungsjahr gilt die Grenze von 25.000 € für das laufende Jahr. Konten 4184/8192 seit 2026 (DATEV-Kontenrahmen, laut Lexware-Hilfe)"
+ }
+}

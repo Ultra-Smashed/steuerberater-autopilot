@@ -1,0 +1,9 @@
+Auftragskonto;Buchungstag;Valutadatum;Buchungstext;Verwendungszweck;Beguenstigter/Zahlungspflichtiger;Betrag;Waehrung;Info
+DE00TEST;04.01.2027;04.01.2027;UMSATZ;Rechnung NC-2027-0113;Nordlicht Coworking GmbH;-297,50;EUR;Umsatz gebucht
+DE00TEST;04.01.2027;04.01.2027;UMSATZ;Beitrag 2027 Vertrag 99812;Beispiel Versicherung AG;-312,00;EUR;Umsatz gebucht
+DE00TEST;11.01.2027;11.01.2027;UMSATZ;USt-Voranmeldung 4. Quartal;Finanzamt Musterstadt;-1.842,00;EUR;Umsatz gebucht
+DE00TEST;12.01.2027;12.01.2027;UMSATZ;Re 2027-03 abzgl. 3 % Skonto;Lena Beispiel;-970,00;EUR;Umsatz gebucht
+DE00TEST;15.01.2027;15.01.2027;UMSATZ;RE-2027-001;Weberei Fiktiv GmbH;2.380,00;EUR;Umsatz gebucht
+DE00TEST;18.01.2027;18.01.2027;UMSATZ;Sammelzahlung DP Januar;Druckerei Probe GmbH;-178,50;EUR;Umsatz gebucht
+DE00TEST;20.01.2027;20.01.2027;UMSATZ;Privatentnahme;Alex Beispiel;-500,00;EUR;Umsatz gebucht
+DE00TEST;25.01.2027;25.01.2027;UMSATZ;Gutschrift DP-G-017;Druckerei Probe GmbH;23,80;EUR;Umsatz gebucht

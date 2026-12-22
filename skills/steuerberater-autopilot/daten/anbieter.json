@@ -1,0 +1,27 @@
+{
+  "stand": "2026-12-22",
+  "hinweis": "aliase: so steht der Anbieter auf Rechnung oder Kontoauszug, klein, ohne Sonderzeichen. Links sind Startpunkte. Der erste Treffer zählt, Spezielleres steht deshalb oben.",
+  "anbieter": [
+    {"name": "AWS", "kategorie": "software", "portal": "", "aliase": ["amazon web services", "aws emea"], "wo": "AWS-Konsole, Billing, Invoices", "link": "https://console.aws.amazon.com/billing"},
+    {"name": "Google Workspace", "kategorie": "software", "portal": "", "aliase": ["google workspace", "google cloud emea"], "wo": "Google Admin-Konsole, Abrechnung", "link": "https://admin.google.com"},
+    {"name": "Amazon", "portal": "amazon", "aliase": ["amazon", "amzn", "amzn mktp"], "wo": "Amazon, Meine Bestellungen, Rechnung", "link": "https://www.amazon.de"},
+    {"name": "Google Ads", "kategorie": "werbung", "portal": "google-ads", "aliase": ["google ads", "google ireland", "google"], "wo": "Google Ads, Abrechnung, Dokumente", "link": "https://ads.google.com"},
+    {"name": "Meta", "portal": "meta", "aliase": ["meta platforms", "facebook", "facebk", "instagram", "metapay"], "wo": "Meta, Abrechnung, Zahlungsaktivität", "link": "https://business.facebook.com"},
+    {"name": "LinkedIn", "portal": "linkedin", "aliase": ["linkedin"], "wo": "LinkedIn, Kampagnen-Manager oder Premium, Abrechnung", "link": "https://www.linkedin.com"},
+    {"name": "Adobe", "kategorie": "software", "portal": "adobe", "aliase": ["adobe"], "wo": "Adobe-Konto, Bestellungen und Rechnungen", "link": "https://account.adobe.com"},
+    {"name": "Telekom", "portal": "telekom", "aliase": ["telekom", "telekom deutschland"], "wo": "Telekom, Kundencenter, Rechnung", "link": "https://www.telekom.de"},
+    {"name": "ChatGPT", "kategorie": "software", "portal": "chatgpt", "aliase": ["chatgpt"], "wo": "ChatGPT, Einstellungen, Abrechnung, Verlauf", "link": "https://chatgpt.com"},
+    {"name": "OpenAI", "kategorie": "software", "portal": "openai", "aliase": ["openai"], "wo": "OpenAI-Plattform (API), Billing, Billing history", "link": "https://platform.openai.com/settings/organization/billing/history"},
+    {"name": "Vercel", "kategorie": "software", "portal": "", "aliase": ["vercel"], "wo": "Vercel, Kundenkonto, Rechnungen", "link": "https://vercel.com"},
+    {"name": "ManyChat", "kategorie": "software", "portal": "", "aliase": ["manychat"], "wo": "ManyChat, Kundenkonto, Rechnungen", "link": "https://manychat.com"},
+    {"name": "Clerk", "kategorie": "software", "portal": "", "aliase": ["clerk com", "clerk inc"], "wo": "Clerk, Kundenkonto, Rechnungen", "link": "https://dashboard.clerk.com"},
+    {"name": "Resend", "kategorie": "software", "portal": "", "aliase": ["resend"], "wo": "Resend, Kundenkonto, Rechnungen", "link": "https://resend.com"},
+    {"name": "Notion", "kategorie": "software", "portal": "", "aliase": ["notion"], "wo": "Notion, Kundenkonto, Rechnungen", "link": "https://www.notion.so"},
+    {"name": "Supabase", "kategorie": "software", "portal": "", "aliase": ["supabase"], "wo": "Supabase, Kundenkonto, Rechnungen", "link": "https://supabase.com/dashboard"},
+    {"name": "Apple", "portal": "", "aliase": ["apple com"], "wo": "Apple, Kundenkonto, Rechnungen", "link": "https://reportaproblem.apple.com"},
+    {"name": "Lexware Office", "kategorie": "software", "portal": "", "aliase": ["lexware office"], "wo": "Lexware Office, Kundenkonto, Rechnungen", "link": "https://app.lexware.de"},
+    {"name": "1&1", "portal": "", "aliase": ["1 1 telecom", "1und1"], "wo": "1&1, Kundenkonto, Rechnungen", "link": "https://control-center.1und1.de"},
+    {"name": "Domain-Offensive", "kategorie": "software", "portal": "", "aliase": ["domain offensive"], "wo": "Domain-Offensive, Kundenkonto, Rechnungen", "link": "https://www.do.de"},
+    {"name": "Finom", "kategorie": "bankgebuehr", "portal": "", "aliase": ["pnl fintech", "finom"], "wo": "Finom, Einstellungen, Tarif und Rechnungen", "link": "https://app.finom.co"}
+  ]
+}

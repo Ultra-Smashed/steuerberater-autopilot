@@ -1,0 +1,9 @@
+Auftragskonto;Buchungstag;Valutadatum;Buchungstext;Verwendungszweck;Beguenstigter/Zahlungspflichtiger;Betrag;Waehrung;Info
+DE00TEST;18.01.2027;18.01.2027;UMSATZ;Sammelzahlung DP Januar;Druckerei Probe GmbH;-178,50;EUR;Umsatz gebucht
+DE00TEST;20.01.2027;20.01.2027;UMSATZ;Privatentnahme;Alex Beispiel;-500,00;EUR;Umsatz gebucht
+DE00TEST;25.01.2027;25.01.2027;UMSATZ;Gutschrift DP-G-017;Druckerei Probe GmbH;23,80;EUR;Umsatz gebucht
+DE00TEST;26.01.2027;26.01.2027;UMSATZ;Mobilfunk Kundennr 123;Telekom Deutschland GmbH;-39,95;EUR;Umsatz gebucht
+DE00TEST;27.01.2027;27.01.2027;UMSATZ;STRIPE PAYOUT;Stripe Payments;842,17;EUR;Umsatz gebucht
+DE00TEST;29.01.2027;29.01.2027;UMSATZ;Ausgleich Karte Januar;Kreditkartenabrechnung;-1.350,00;EUR;Umsatz gebucht
+DE00TEST;29.01.2027;29.01.2027;UMSATZ;Entgeltabschluss Kontoführung;;-12,90;EUR;Umsatz gebucht
+DE00TEST;31.01.2027;31.01.2027;UMSATZ;noch nicht gebucht;Irgendwer;-5,00;EUR;Umsatz vorgemerkt

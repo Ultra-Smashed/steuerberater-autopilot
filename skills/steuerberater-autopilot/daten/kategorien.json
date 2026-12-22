@@ -1,0 +1,212 @@
+{
+ "stand": "2026-12-22",
+ "quellen": [
+  "Kontenrahmen SKR03/SKR04, Rechtsstand Juni 2026 (steuerschroeder.de)",
+  "DATEV SKR04 Art.-Nr. 11175 (ältere Ausgabe, zum Abgleich)"
+ ],
+ "hinweis": "Vorschläge. Welche Konten die Kanzlei nutzt, entscheidet sie. Abweichungen mit kontierung.py regel festhalten.",
+ "kategorien": {
+  "software": {
+   "name": "Software-Abos, Lizenzen, Domains, Webhosting",
+   "skr04": "6837",
+   "skr03": "4964"
+  },
+  "internet": {
+   "name": "Internetanschluss",
+   "skr04": "6810",
+   "skr03": "4925"
+  },
+  "telefon": {
+   "name": "Telefon",
+   "skr04": "6805",
+   "skr03": "4920"
+  },
+  "werbung": {
+   "name": "Werbung",
+   "skr04": "6600",
+   "skr03": "4600"
+  },
+  "fremdleistung": {
+   "name": "Fremdleistungen, Freelancer",
+   "skr04": "5900",
+   "skr03": "3100"
+  },
+  "beratung": {
+   "name": "Rechts- und Beratungskosten",
+   "skr04": "6825",
+   "skr03": "4950"
+  },
+  "buchfuehrung": {
+   "name": "Buchführungskosten",
+   "skr04": "6830",
+   "skr03": "4955"
+  },
+  "abschluss": {
+   "name": "Jahresabschluss, Steuererklärungen",
+   "skr04": "6827",
+   "skr03": "4957"
+  },
+  "buero": {
+   "name": "Bürobedarf",
+   "skr04": "6815",
+   "skr03": "4930"
+  },
+  "buecher": {
+   "name": "Bücher, Zeitschriften",
+   "skr04": "6820",
+   "skr03": "4940"
+  },
+  "fortbildung": {
+   "name": "Fortbildung",
+   "skr04": "6821",
+   "skr03": "4945"
+  },
+  "miete": {
+   "name": "Miete, Coworking",
+   "skr04": "6310",
+   "skr03": "4210"
+  },
+  "strom": {
+   "name": "Gas, Strom, Wasser",
+   "skr04": "6325",
+   "skr03": "4240"
+  },
+  "bankgebuehr": {
+   "name": "Bankgebühren, Gebühren von Zahlungsanbietern",
+   "skr04": "6855",
+   "skr03": "4970"
+  },
+  "versicherung": {
+   "name": "Betriebliche Versicherungen",
+   "skr04": "6400",
+   "skr03": "4360"
+  },
+  "beitrag": {
+   "name": "Beiträge (Kammer, Verband)",
+   "skr04": "6420",
+   "skr03": "4380"
+  },
+  "wartung": {
+   "name": "Wartung von Hard- und Software",
+   "skr04": "6495",
+   "skr03": "4806"
+  },
+  "bewirtung": {
+   "name": "Geschäftsessen mit Externen",
+   "skr04": "6640",
+   "skr03": "4650",
+   "nicht_abziehbar": {
+    "skr04": "6644",
+    "skr03": "4654"
+   },
+   "sonderfall": "Bewirtung"
+  },
+  "aufmerksamkeit": {
+   "name": "Kaffee, Getränke, kleine Aufmerksamkeiten",
+   "skr04": "6643",
+   "skr03": "4653"
+  },
+  "reise-fahrt": {
+   "name": "Reise: Bahn, Flug, Taxi, Kilometergeld",
+   "skr04": "6663",
+   "skr03": "4663",
+   "einzel": {
+    "skr04": "6673",
+    "skr03": "4673"
+   },
+   "sonderfall": "Reisekosten"
+  },
+  "reise-hotel": {
+   "name": "Reise: Übernachtung",
+   "skr04": "6660",
+   "skr03": "4666",
+   "einzel": {
+    "skr04": "6680",
+    "skr03": "4676"
+   },
+   "sonderfall": "Reisekosten"
+  },
+  "reise-verpflegung": {
+   "name": "Reise: Verpflegungspauschale",
+   "skr04": "6664",
+   "skr03": "4664",
+   "einzel": {
+    "skr04": "6674",
+    "skr03": "4674"
+   },
+   "sonderfall": "Reisekosten"
+  },
+  "anschaffung": {
+   "name": "Geräte, Möbel und andere Anschaffungen",
+   "skr04": "6260",
+   "skr03": "4855",
+   "anlage": {
+    "skr04": "0690",
+    "skr03": "0490"
+   },
+   "sonderfall": "Anlage"
+  },
+  "sonstiges": {
+   "name": "Sonstige betriebliche Aufwendungen",
+   "skr04": "6300",
+   "skr03": "4900"
+  },
+  "ust-vorauszahlung": {
+   "name": "Umsatzsteuer-Vorauszahlung",
+   "skr04": "3820",
+   "skr03": "1780"
+  },
+  "koerperschaftsteuer": {
+   "name": "Körperschaftsteuer",
+   "skr04": "7600",
+   "skr03": "2200"
+  },
+  "gewerbesteuer": {
+   "name": "Gewerbesteuer",
+   "skr04": "7610",
+   "skr03": "4320"
+  }
+ },
+ "feste_konten": {
+  "skr04": {
+   "bank": "1800",
+   "geldtransit": "1460",
+   "privat": "2100",
+   "erloes_19": "4400",
+   "erloes_7": "4300",
+   "erloes_eu": "4336",
+   "erloes_drittland": "4338",
+   "paypal": "1820",
+   "stripe": "1830",
+   "shopify": "1840",
+   "oss_ware": "4320",
+   "oss_digital": "4331",
+   "ausfuhr": "4120",
+   "ig_lieferung": "4125",
+   "kursgewinn": "4840",
+   "kursverlust": "6880",
+   "kleinunternehmer": "4184",
+   "kleinunternehmer_bis_2025": "4185"
+  },
+  "skr03": {
+   "bank": "1200",
+   "geldtransit": "1360",
+   "privat": "1800",
+   "erloes_19": "8400",
+   "erloes_7": "8300",
+   "erloes_eu": "8336",
+   "erloes_drittland": "8338",
+   "paypal": "1220",
+   "stripe": "1230",
+   "shopify": "1240",
+   "oss_ware": "8320",
+   "oss_digital": "8331",
+   "ausfuhr": "8120",
+   "ig_lieferung": "8125",
+   "kursgewinn": "2660",
+   "kursverlust": "2150",
+   "kleinunternehmer": "8192",
+   "kleinunternehmer_bis_2025": "8195"
+  }
+ }
+}

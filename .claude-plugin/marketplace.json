@@ -1,0 +1,16 @@
+{
+  "name": "steuerberater-autopilot",
+  "description": "Vorbuchhaltung für deinen Steuerberater, ohne Buchhaltungsprogramm.",
+  "owner": {
+    "name": "Christopher Thanisch",
+    "url": "https://thanisch.co"
+  },
+  "plugins": [
+    {
+      "name": "steuerberater-autopilot",
+      "description": "Sammelt Belege, findet Zahlungen ohne Beleg, schlägt Buchungen vor und erzeugt nach Freigabe eine DATEV-Datei für die Kanzlei. Beta.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

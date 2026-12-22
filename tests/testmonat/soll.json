@@ -1,0 +1,370 @@
+{
+ "belege": [
+  {
+   "datei": "scan_001.pdf",
+   "datum": "2027-01-04",
+   "lieferant": "Nordlicht Coworking GmbH",
+   "nummer": "NC-2027-0113",
+   "brutto": "297,50",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "invoice-88121.pdf",
+   "datum": "2027-01-05",
+   "lieferant": "Cloudnebel Software Ltd., Dublin",
+   "nummer": "CN-88121",
+   "brutto": "49,00",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "receipt_usd.pdf",
+   "datum": "2027-01-07",
+   "lieferant": "Pixelforge Inc., Austin",
+   "nummer": "PF-55210",
+   "brutto": "120,00",
+   "waehrung": "USD",
+   "art": "eingang"
+  },
+  {
+   "datei": "trattoria.pdf",
+   "datum": "2027-01-12",
+   "lieferant": "Trattoria Beispiel",
+   "nummer": "4711",
+   "brutto": "86,40",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "kamera.pdf",
+   "datum": "2027-01-14",
+   "lieferant": "Fotohaus Muster KG",
+   "nummer": "FM-20931",
+   "brutto": "2.499,00",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "druck_a.pdf",
+   "datum": "2027-01-08",
+   "lieferant": "Druckerei Probe GmbH",
+   "nummer": "DP-3301",
+   "brutto": "119,00",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "druck_b.pdf",
+   "datum": "2027-01-15",
+   "lieferant": "Druckerei Probe GmbH",
+   "nummer": "DP-3322",
+   "brutto": "59,50",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "texterin.pdf",
+   "datum": "2027-01-11",
+   "lieferant": "Lena Beispiel Textbüro",
+   "nummer": "2027-03",
+   "brutto": "1.000,00",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "hotel.pdf",
+   "datum": "2027-01-20",
+   "lieferant": "Hotel Musterhof",
+   "nummer": "HM-778",
+   "brutto": "214,00",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "bahn.pdf",
+   "datum": "2027-01-19",
+   "lieferant": "Musterbahn AG",
+   "nummer": "MB-90017263",
+   "brutto": "89,90",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "gutschrift_druck.pdf",
+   "datum": "2027-01-22",
+   "lieferant": "Druckerei Probe GmbH",
+   "nummer": "DP-G-017",
+   "brutto": "-23,80",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "versicherung.pdf",
+   "datum": "2027-01-02",
+   "lieferant": "Beispiel Versicherung AG",
+   "nummer": "BV-2027-5512",
+   "brutto": "312,00",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "offen_design.pdf",
+   "datum": "2027-01-28",
+   "lieferant": "Studio Entwurf GbR",
+   "nummer": "SE-119",
+   "brutto": "714,00",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "tanken.pdf",
+   "datum": "2027-01-21",
+   "lieferant": "Tankstelle Platzhalter",
+   "nummer": "",
+   "brutto": "64,02",
+   "waehrung": "EUR",
+   "art": "eingang"
+  },
+  {
+   "datei": "RE-2027-001.pdf",
+   "datum": "2027-01-05",
+   "lieferant": "Weberei Fiktiv GmbH",
+   "nummer": "RE-2027-001",
+   "brutto": "2.380,00",
+   "waehrung": "EUR",
+   "art": "ausgang"
+  },
+  {
+   "datei": "RE-2027-002.pdf",
+   "datum": "2027-01-18",
+   "lieferant": "Bäckerei Erfunden OHG",
+   "nummer": "RE-2027-002",
+   "brutto": "1.190,00",
+   "waehrung": "EUR",
+   "art": "ausgang"
+  }
+ ],
+ "umsaetze": [
+  {
+   "konto": "giro",
+   "datum": "04.01.2027",
+   "betrag": "-297,50",
+   "name": "Nordlicht Coworking GmbH",
+   "zweck": "Rechnung NC-2027-0113",
+   "status": "klar",
+   "belege": [
+    "scan_001"
+   ]
+  },
+  {
+   "konto": "giro",
+   "datum": "04.01.2027",
+   "betrag": "-312,00",
+   "name": "Beispiel Versicherung AG",
+   "zweck": "Beitrag 2027 Vertrag 99812",
+   "status": "klar",
+   "belege": [
+    "versicherung"
+   ]
+  },
+  {
+   "konto": "giro",
+   "datum": "11.01.2027",
+   "betrag": "-1.842,00",
+   "name": "Finanzamt Musterstadt",
+   "zweck": "USt-Voranmeldung 4. Quartal",
+   "status": "fehlt",
+   "belege": []
+  },
+  {
+   "konto": "giro",
+   "datum": "12.01.2027",
+   "betrag": "-970,00",
+   "name": "Lena Beispiel",
+   "zweck": "Re 2027-03 abzgl. 3 % Skonto",
+   "status": "pruefen",
+   "belege": [
+    "texterin"
+   ]
+  },
+  {
+   "konto": "giro",
+   "datum": "15.01.2027",
+   "betrag": "2.380,00",
+   "name": "Weberei Fiktiv GmbH",
+   "zweck": "RE-2027-001",
+   "status": "klar",
+   "belege": [
+    "RE-2027-001"
+   ]
+  },
+  {
+   "konto": "giro",
+   "datum": "18.01.2027",
+   "betrag": "-178,50",
+   "name": "Druckerei Probe GmbH",
+   "zweck": "Sammelzahlung DP Januar",
+   "status": "pruefen",
+   "belege": [
+    "druck_a",
+    "druck_b"
+   ]
+  },
+  {
+   "konto": "giro",
+   "datum": "20.01.2027",
+   "betrag": "-500,00",
+   "name": "Alex Beispiel",
+   "zweck": "Privatentnahme",
+   "status": "fehlt",
+   "belege": []
+  },
+  {
+   "konto": "giro",
+   "datum": "25.01.2027",
+   "betrag": "23,80",
+   "name": "Druckerei Probe GmbH",
+   "zweck": "Gutschrift DP-G-017",
+   "status": "klar",
+   "belege": [
+    "gutschrift_druck"
+   ]
+  },
+  {
+   "konto": "giro",
+   "datum": "26.01.2027",
+   "betrag": "-39,95",
+   "name": "Telekom Deutschland GmbH",
+   "zweck": "Mobilfunk Kundennr 123",
+   "status": "fehlt",
+   "belege": []
+  },
+  {
+   "konto": "giro",
+   "datum": "27.01.2027",
+   "betrag": "842,17",
+   "name": "Stripe Payments",
+   "zweck": "STRIPE PAYOUT",
+   "status": "fehlt",
+   "belege": []
+  },
+  {
+   "konto": "giro",
+   "datum": "29.01.2027",
+   "betrag": "-1.350,00",
+   "name": "Kreditkartenabrechnung",
+   "zweck": "Ausgleich Karte Januar",
+   "status": "fehlt",
+   "belege": []
+  },
+  {
+   "konto": "giro",
+   "datum": "29.01.2027",
+   "betrag": "-12,90",
+   "name": "",
+   "zweck": "Entgeltabschluss Kontoführung",
+   "status": "fehlt",
+   "belege": []
+  },
+  {
+   "konto": "karte",
+   "datum": "2027-01-06",
+   "betrag": "-49.00",
+   "name": "CLOUDNEBEL SOFTWARE",
+   "zweck": "Dublin",
+   "status": "klar",
+   "belege": [
+    "invoice-88121"
+   ]
+  },
+  {
+   "konto": "karte",
+   "datum": "2027-01-08",
+   "betrag": "-111.32",
+   "name": "PIXELFORGE INC",
+   "zweck": "USD 120.00",
+   "status": "pruefen",
+   "belege": [
+    "receipt_usd"
+   ]
+  },
+  {
+   "konto": "karte",
+   "datum": "2027-01-12",
+   "betrag": "-95.00",
+   "name": "TRATTORIA BEISPIEL",
+   "zweck": "Koeln",
+   "status": "pruefen",
+   "belege": [
+    "trattoria"
+   ]
+  },
+  {
+   "konto": "karte",
+   "datum": "2027-01-14",
+   "betrag": "-2499.00",
+   "name": "FOTOHAUS MUSTER",
+   "zweck": "Koeln",
+   "status": "klar",
+   "belege": [
+    "kamera"
+   ]
+  },
+  {
+   "konto": "karte",
+   "datum": "2027-01-19",
+   "betrag": "-89.90",
+   "name": "MUSTERBAHN",
+   "zweck": "Ticket",
+   "status": "klar",
+   "belege": [
+    "bahn"
+   ]
+  },
+  {
+   "konto": "karte",
+   "datum": "2027-01-21",
+   "betrag": "-64.02",
+   "name": "PLH STATION 0815",
+   "zweck": "Koeln",
+   "status": "pruefen",
+   "belege": [
+    "tanken"
+   ]
+  },
+  {
+   "konto": "karte",
+   "datum": "2027-01-21",
+   "betrag": "-214.00",
+   "name": "HOTEL MUSTERHOF",
+   "zweck": "Hamburg",
+   "status": "klar",
+   "belege": [
+    "hotel"
+   ]
+  },
+  {
+   "konto": "karte",
+   "datum": "2027-01-23",
+   "betrag": "-27.99",
+   "name": "AMZN Mktp DE",
+   "zweck": "Bestellung",
+   "status": "fehlt",
+   "belege": []
+  },
+  {
+   "konto": "karte",
+   "datum": "2027-01-23",
+   "betrag": "-27.99",
+   "name": "AMZN Mktp DE",
+   "zweck": "Bestellung",
+   "status": "fehlt",
+   "belege": []
+  }
+ ],
+ "belege_ohne_zahlung": [
+  "offen_design",
+  "RE-2027-002"
+ ]
+}
