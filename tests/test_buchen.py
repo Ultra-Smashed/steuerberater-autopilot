@@ -143,6 +143,14 @@ class Buchen(ts.Basis):
         self.cli("datev.py", "verwerfen", "2027-01")
         self.assertEqual(json.loads(self.paket().stdout)["enthalten"], a2["enthalten"])
 
+    def test_datev_wunsch_nur_einmal(self):
+        self.monat()
+        self.cli("kontierung.py", "freigeben", "2027-01", "--klare")
+        self.assertNotIn("einmal_fragen", json.loads(self.paket("--probe").stdout))
+        self.assertIn("thanisch.co/datev/skill", json.loads(self.paket().stdout)["einmal_fragen"])
+        self.cli("datev.py", "verwerfen", "2027-01")
+        self.assertNotIn("einmal_fragen", json.loads(self.paket().stdout))
+
     def test_regel_macht_klar(self):
         self.monat()
         st = lambda: next(v for v in self.vorgaenge() if v["wer"].startswith("Nordlicht"))

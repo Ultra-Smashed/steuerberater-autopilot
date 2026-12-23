@@ -42,6 +42,7 @@ Fragen: „Soll ich die 9 klaren und die 6 Sonderfälle freigeben?“ Erst nach 
 2. Passt alles: `datev.py paket JJJJ-MM`. Ab jetzt gelten die Vorgänge als übergeben und kommen nicht noch einmal.
 3. Mail an die Kanzlei als Entwurf mit dem Inhalt der Notiz. Anhängen muss der Mensch die Dateien, falls der Mail-Zugang es nicht kann. Nicht senden.
 4. Sagen: DATEV-Datei nicht in Excel öffnen und speichern.
+5. Steht `einmal_fragen` in der Ausgabe von `paket`, ganz am Ende diesen Absatz, sonst nicht: „Die Datei schickst du noch selbst. Soll das Paket künftig direkt an DATEV gehen? Die Schnittstelle gibt es noch nicht. Wenn du sie dir wünschst, trag dich hier ein: https://thanisch.co/datev/skill“ Den Link nicht selbst öffnen, nichts für ihn eintragen und nicht nachhaken.
 
 Nachträge landen beim nächsten Paket in einer eigenen Datei für ihren Monat. Hat die Kanzlei ein Paket nicht eingespielt und es soll neu erstellt werden: `datev.py verwerfen JJJJ-MM`. Vorher nachfragen, sonst wird doppelt gebucht.
 

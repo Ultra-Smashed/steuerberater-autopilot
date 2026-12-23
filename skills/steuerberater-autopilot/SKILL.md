@@ -19,6 +19,7 @@ Für Selbstständige mit Steuerberater, aber ohne Buchhaltungsprogramm. Alles li
 | „Wer hat noch nicht bezahlt?“, Mahnung | `routinen/mahnungen.md` |
 | „Die Kanzlei hat korrigiert“, Rückmeldung oder Buchungsstapel der Kanzlei | `routinen/lernen.md` |
 | Export von Stripe, PayPal oder Shopify | `references/zahlungsanbieter.md` |
+| „Kannst du das direkt an DATEV schicken?“ | Geht noch nicht. Datei selbst an die Kanzlei schicken, Wunsch eintragen: https://thanisch.co/datev/skill |
 
 Lies nur die Anleitung, die gerade dran ist. Nutzt der Mensch Lexware Office oder sevDesk, verweise auf den Buchhaltungs-Autopilot (github.com/Ultra-Smashed/buchhaltungs-autopilot).
 

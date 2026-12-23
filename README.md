@@ -4,7 +4,7 @@ Ein Skill für Claude. Er macht die Vorbuchhaltung für deinen Steuerberater, **
 
 Kostenlos, MIT-Lizenz. Du nutzt schon Lexware Office oder sevDesk? Dann nimm den [Buchhaltungs-Autopilot](https://github.com/Ultra-Smashed/buchhaltungs-autopilot).
 
-> **Beta (0.4.1).** Teste zuerst mit einem Monat und gib die Datei deiner Kanzlei mit der Bitte, sie vor der Übernahme zu prüfen. [Was noch nicht geprüft ist](#beta-was-noch-nicht-geprüft-ist)
+> **Beta (0.4.2).** Teste zuerst mit einem Monat und gib die Datei deiner Kanzlei mit der Bitte, sie vor der Übernahme zu prüfen. [Was noch nicht geprüft ist](#beta-was-noch-nicht-geprüft-ist)
 
 Die Morgen-Nachricht sieht so aus (Beispiel):
 
@@ -28,6 +28,7 @@ Nicht gelaufen: Amazon (abgemeldet)
 | **Shops** | Auszahlungen von Stripe, PayPal und Shopify in Verkäufe, Erstattungen und Gebühren aufteilen, auch mit 7 % und 19 %, EU-Kunden (OSS), Drittland und Fremdwährung |
 | **Mahnen** | überfällige eigene Rechnungen finden, Erinnerung und Mahnung als Entwurf |
 | **Übergeben** | nach deiner Freigabe: DATEV-Buchungsstapel, Belege und eine Notiz mit allem, was offen ist |
+| | Direkt an DATEV übertragen kann er noch nicht. Wünschst du dir das? [Trag dich ein](https://thanisch.co/datev/github) |
 | **Lernen** | aus Korrekturen der Kanzlei Regeln vorschlagen, die ab dem nächsten Monat gelten |
 
 ## Was er nie macht

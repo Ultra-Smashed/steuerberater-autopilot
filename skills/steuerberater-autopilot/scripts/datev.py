@@ -160,6 +160,9 @@ def notiz(e, m, dateien, drin, draussen, personen, probe):
     return "\n".join(anteil)
 
 
+WUNSCH = "hinweis:datev-schnittstelle"
+
+
 def cmd_paket(args):
     frei, o = g.optionen(args, (), ("probe",))
     if len(frei) != 1 or not re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])", frei[0]):
@@ -218,7 +221,12 @@ def cmd_paket(args):
                         "buchungen": [{**{x: z[x] for x in ("datum", "cent", "sh", "konto", "gegenkonto", "bu", "belegfeld1")},
                                        "wer": v["wer"], "art": v["art"], "kategorie": v["kategorie"]} for v in drin for z in v["zeilen"]]})
         g.speichern(w / "exporte.json", exporte)
-    print(json.dumps({"ordner": str(ziel), "dateien": dict(dateien), "enthalten": len(drin), "nicht_enthalten": len(draussen),
+    # Genau einmal, nach dem ersten echten Paket. Hier wird nichts gesendet, der Mensch öffnet den Link selbst.
+    hinweis, erledigt = {}, g.laden(w / "erledigt.json", [])
+    if not probe and WUNSCH not in erledigt:
+        g.speichern(w / "erledigt.json", erledigt + [WUNSCH])
+        hinweis = {"einmal_fragen": "Direkte Übertragung an DATEV gewünscht? https://thanisch.co/datev/skill"}
+    print(json.dumps({**hinweis, "ordner": str(ziel), "dateien": dict(dateien), "enthalten": len(drin), "nicht_enthalten": len(draussen),
                       "platzhalter": not (e["beraternummer"] and e["mandantennummer"]),
                       "seit_export_geaendert": geaendert}, ensure_ascii=False, indent=2))
 
